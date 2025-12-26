@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md Tanzimul Islam Refat | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: #050816;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .animate-blob {
+            animation: blob 7s infinite;
+        }
+
+        @keyframes blob {
+            0% { transform: translate(0px, 0px) scale(1); }
+            33% { transform: translate(30px, -50px) scale(1.1); }
+            66% { transform: translate(-20px, 20px) scale(0.9); }
+            100% { transform: translate(0px, 0px) scale(1); }
+        }
+
+        .delay-2000 { animation-delay: 2s; }
+        .delay-4000 { animation-delay: 4s; }
+
+        .gradient-text {
+            background: linear-gradient(to right, #60a5fa, #a855f7, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="text-gray-100 overflow-x-hidden">
+
+    <div class="fixed top-0 -z-10 h-full w-full">
+        <div class="absolute top-0 -left-4 w-72 h-72 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
+        <div class="absolute top-0 -right-4 w-72 h-72 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob delay-2000"></div>
+        <div class="absolute -bottom-8 left-20 w-72 h-72 bg-pink-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob delay-4000"></div>
+    </div>
+
+    <nav class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50">
+        <div class="glass px-6 py-3 rounded-full flex gap-8 items-center border border-white/10 shadow-2xl">
+            <a href="#home" class="hover:text-blue-400 transition-colors"><i class="fas fa-home"></i></a>
+            <a href="#experience" class="hover:text-blue-400 transition-colors"><i class="fas fa-briefcase"></i></a>
+            <a href="#projects" class="hover:text-blue-400 transition-colors"><i class="fas fa-code"></i></a>
+            <a href="#skills" class="hover:text-blue-400 transition-colors"><i class="fas fa-graduation-cap"></i></a>
+        </div>
+    </nav>
+
+    <section id="home" class="min-vh-100 pt-32 pb-20 px-6 max-w-6xl mx-auto flex flex-col items-center text-center">
+        <div class="inline-block glass px-4 py-1 rounded-full text-blue-400 text-sm font-medium mb-6 animate-pulse">
+            Software Engineering Enthusiast
+        </div>
+        <h1 class="text-6xl md:text-8xl font-bold mb-6 tracking-tight">
+            Md Tanzimul <br> <span class="gradient-text">Islam Refat</span> 
+        </h1>
+        <p class="text-gray-400 text-xl max-w-2xl mb-10 leading-relaxed">
+            Major in Computing and Information Systems at Daffodil International University. 
+            Focusing on high-performance web architecture and reactive frontends.
+        </p>
+        <div class="flex gap-4">
+            <a href="https://github.com/tanzimul3islam" target="_blank" class="bg-white text-black px-8 py-3 rounded-full font-bold hover:scale-105 transition-transform">GitHub</a>
+            <a href="https://www.linkedin.com/in/mdtanzimulislamrefat/" target="_blank" class="glass px-8 py-3 rounded-full font-bold hover:bg-white/10 transition-all">LinkedIn</a>
+        </div>
+    </section>
+
+    <section id="experience" class="py-24 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold mb-16 flex items-center gap-4">
+            <span class="h-px w-12 bg-blue-500"></span> 01. Experience
+        </h2>
+        <div class="space-y-12">
+            <div class="group relative glass p-8 rounded-3xl hover:border-blue-500/50 transition-all duration-500">
+                <div class="flex flex-col md:flex-row justify-between mb-4">
+                    <h3 class="text-2xl font-bold group-hover:text-blue-400 transition-colors">Frontend Developer Intern</h3>
+                    <span class="text-blue-400 font-mono">Jan 2025 - Present</span>
+                </div>
+                <p class="text-lg text-gray-300 mb-4 font-semibold">Daffodil International University</p>
+                <ul class="space-y-3 text-gray-400">
+                    <li class="flex gap-3"><i class="fas fa-caret-right text-blue-500 mt-1"></i> Developing responsive frontends using React.js and modern JavaScript (ES6+).</li>
+                    <li class="flex gap-3"><i class="fas fa-caret-right text-blue-500 mt-1"></i> Translating UI/UX designs into high-quality, reusable components.</li>
+                    <li class="flex gap-3"><i class="fas fa-caret-right text-blue-500 mt-1"></i> Optimizing performance for internal university platforms.</li>
+                </ul>
+            </div>
+            
+            <div class="glass p-8 rounded-3xl opacity-70 hover:opacity-100 transition-opacity">
+                <div class="flex flex-col md:flex-row justify-between mb-2">
+                    <h3 class="text-xl font-bold">Career Ambassador</h3>
+                    <span class="text-gray-500 font-mono">Feb 2025 - Present</span>
+                </div>
+                <p class="text-gray-300">Organizing professional development workshops for students.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold mb-16 flex items-center gap-4">
+            <span class="h-px w-12 bg-purple-500"></span> 02. Build Work
+        </h2>
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="group glass p-8 rounded-3xl hover:-translate-y-2 transition-all duration-500 relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-100 transition-opacity">
+                    <a href="https://github.com/tanzimul3islam/my-invoice-app" target="_blank"> <i class="fas fa-external-link-alt text-4xl"></i></a>
+                </div>
+                <h4 class="text-blue-400 font-mono mb-2 uppercase text-xs tracking-widest">Full Stack</h4>
+                <h3 class="text-2xl font-bold mb-4">Invoice Management App</h3>
+                <p class="text-gray-400 mb-6">Built with Clerk authentication and Stripe for payment processing. Utilized Drizzle ORM for efficient data handling.</p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="text-xs font-mono px-3 py-1 bg-white/5 rounded-full">Next.js</span>
+                    <span class="text-xs font-mono px-3 py-1 bg-white/5 rounded-full">MySQL</span>
+                    <span class="text-xs font-mono px-3 py-1 bg-white/5 rounded-full">Docker</span>
+                </div>
+            </div>
+
+            <div class="group glass p-8 rounded-3xl hover:-translate-y-2 transition-all duration-500">
+                 <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-100 transition-opacity">
+                   <a href="https://github.com/tanzimul3islam/airplane_system" target="_blank"><i class="fas fa-external-link-alt text-4xl"></i></a>
+                </div>
+                <h4 class="text-purple-400 font-mono mb-2 uppercase text-xs tracking-widest">Backend</h4>
+                <h3 class="text-2xl font-bold mb-4">Airline Reservation System</h3>
+                <p class="text-gray-400 mb-6">Designed backend architecture for flight bookings, seat allocation, and real-time availability updates.</p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="text-xs font-mono px-3 py-1 bg-white/5 rounded-full">Node.js</span>
+                    <span class="text-xs font-mono px-3 py-1 bg-white/5 rounded-full">Express</span>
+                    <span class="text-xs font-mono px-3 py-1 bg-white/5 rounded-full">REST API</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-24 px-6 max-w-6xl mx-auto">
+        <div class="grid lg:grid-cols-2 gap-16">
+            <div>
+                <h2 class="text-3xl font-bold mb-12">Technical Skills</h2>
+                <div class="grid grid-cols-2 gap-8">
+                    <div>
+                        <h5 class="text-blue-400 font-bold mb-4">Frontend</h5>
+                        <ul class="space-y-2 text-gray-400 text-sm">
+                            <li>React.js / Next.js</li>
+                            <li>Tailwind CSS</li>
+                            <li>Shadcn UI</li>
+                            <li>ES6+ JavaScript</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="text-purple-400 font-bold mb-4">Backend</h5>
+                        <ul class="space-y-2 text-gray-400 text-sm">
+                            <li>Node.js / Express</li>
+                            <li>MySQL / MongoDB</li>
+                            <li>Drizzle ORM</li>
+                            <li>REST API Design</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="glass p-8 rounded-3xl">
+                <h2 class="text-2xl font-bold mb-8">Competitive Stats</h2>
+                <div class="space-y-6">
+                    <div class="flex justify-between items-center">
+                        <span class="text-gray-400">Codeforces</span>
+                        <span class="font-mono text-blue-400">860 (Newbie)</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-gray-400">CodeChef</span>
+                        <span class="font-mono text-purple-400">1125 (Newbie)</span>
+                    </div>
+                    <div class="p-4 bg-white/5 rounded-2xl border border-white/5">
+                        <p class="text-sm italic">"Secured 20th position in Take-Off Programming Contest at DIU."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 text-center opacity-50 text-sm">
+        <p>Md Tanzimul Islam Refat &copy; 2025</p>
+    </footer>
+
+</body>
+</html>
